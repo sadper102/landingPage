@@ -589,12 +589,12 @@
             <a href="https://m.me/61588520352122" target="_blank" rel="noopener noreferrer" class="btn-outline-light">ทักแชท Messenger</a>
           </div>
           <p class="cta-contact">อีเมล: <a href="mailto:nattaponhirun4@gmail.com" onclick="sendEmailDirect(event)">nattaponhirun4@gmail.com</a> · เพจ: <a href="https://www.facebook.com/profile.php?id=61588520352122" target="_blank" rel="noopener noreferrer">NEONEX Facebook</a></p>
-          <!-- LINE ส่วนตัวไปก่อน: เมื่อเปิด LINE OA ชื่อ NEONEX แล้ว เปลี่ยนลิงก์และ QR ตรงนี้ ในส่วนท้ายเว็บ และค่า LINE_URL ในสคริปต์ด้านล่าง -->
+          <!-- LINE OA NEONEX (@409siytx): ลิงก์และ QR ตรงนี้ ในส่วนท้ายเว็บ และค่า LINE_URL ในสคริปต์ด้านล่าง ต้องตรงกัน -->
           <div class="line-card">
             <img src="assets/line-qr.png" alt="QR Code สำหรับแอด LINE" width="120" height="120" class="line-qr" loading="lazy">
             <div class="line-info">
               <p class="line-label">สแกนเพื่อแอด LINE</p>
-              <a href="https://line.me/ti/p/~tarnsucked" target="_blank" rel="noopener noreferrer" class="line-link">เพิ่มเพื่อนใน LINE ↗</a>
+              <a href="https://lin.ee/wlyH6cA" target="_blank" rel="noopener noreferrer" class="line-link">เพิ่มเพื่อนใน LINE ↗</a>
             </div>
           </div>
         </div>
@@ -620,7 +620,7 @@
         </div>
         <div class="footer-links">
           <h4>ติดต่อ</h4>
-          <a href="https://line.me/ti/p/~tarnsucked" target="_blank" rel="noopener noreferrer">LINE ↗</a>
+          <a href="https://lin.ee/wlyH6cA" target="_blank" rel="noopener noreferrer">LINE ↗</a>
           <a href="https://m.me/61588520352122" target="_blank" rel="noopener noreferrer">Messenger ↗</a>
           <a href="https://fastwork.com/user/rcl2w2" target="_blank" rel="noopener noreferrer">รีวิวบน Fastwork ↗</a>
           <a href="https://www.facebook.com/profile.php?id=61588520352122" target="_blank" rel="noopener noreferrer">Facebook Page ↗</a>
@@ -877,9 +877,9 @@
       WEBHOOK_URL: 'https://script.google.com/macros/s/AKfycbx5r6pmDoHaghXdcb3DyXRLpM-7qrVbQPkzfLlvZ1NcKPkMId7VKb196EHfdet3sburIw/exec'
     };
 
-    // Personal LINE for now. When the NEONEX LINE OA is ready, change this one value
-    // (and the LINE links/QR in the contact section and footer).
-    const LINE_URL = 'https://line.me/ti/p/~tarnsucked';
+    // NEONEX LINE OA add-friend link. Keep it in sync with the LINE links/QR
+    // in the contact section and footer.
+    const LINE_URL = 'https://lin.ee/wlyH6cA';
 
     // Send a lead to the Google Sheet (integrations/google-apps-script.gs saves a row and emails Tarn).
     // text/plain keeps it a "simple" request (no CORS preflight, which Apps Script doesn't answer).
@@ -1029,7 +1029,7 @@ ${itemsList.join('\n')}
     }
 
     function goToLine() {
-      // LINE personal-ID links can't prefill a message, so copy the brief and ask the visitor to paste it.
+      // Add-friend links can't prefill a message, so copy the brief and ask the visitor to paste it.
       if (navigator.clipboard && lastGeneratedBrief) navigator.clipboard.writeText(lastGeneratedBrief).catch(() => {});
       alert('คัดลอกรายละเอียดให้แล้ว เมื่อเปิด LINE ให้กดวาง (Paste) ในช่องแชทเพื่อส่งหาผมได้เลยครับ');
       window.open(LINE_URL, '_blank');
